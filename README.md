@@ -5,11 +5,14 @@
 ## Columns
 - name, title, firm, role_type (HR/Talent or Engineering hiring manager), location
 - linkedin: the person's public LinkedIn profile URL
-- email: blank on every row. No verified individual email was found, and none are guessed.
+- email_verified (+ email_verified_source_url): address printed in a first-party public source (the person's own LinkedIn posts, firm site, SEC filing, GitHub, university page). 23 rows.
+- email_pattern_inferred (+ email_pattern_used, email_pattern_rate_est_pct_and_source): a GUESS, not verified. First/last name + the firm's usual email pattern + firm domain. The hit rate is the firm's estimate from contact-data sites, not measured here. Filled only when that estimate is 60%+.
+- email_third_party_unverified (+ source URL): address listed by a contact-data or people-search site. Unverified, can be the wrong person.
+- phone_direct: empty on every row. No direct dial for these people was found published.
+- phone_firm_mainline (+ source URL): the firm's published main number. It reaches the firm, not the person.
 - employer_type: Tech / tech-led, or Non-tech employer (a bank, retailer, manufacturer, etc. hiring tech staff). Non-tech employers are tagged, not removed.
 - h1b_sponsorship_evidence: firm-level, from the US Department of Labor LCA disclosure data (FY2026 Q3, https://www.dol.gov/agencies/eta/foreign-labor/performance). Strong = 100+ certified H-1B positions with software / ML / AI / data titles, Moderate = 20-99, Some = under 20.
 - h1b_fy2026q3_certified_software_ml_data_positions: the count behind that label.
-- source: where each row came from.
 
 ## What this is and is not
 - The H-1B column is about the firm. It shows the firm filed and got certified H-1B labor applications for these job types. It does not say this person will sponsor, or that a given opening sponsors. Only one DOL quarter was used, so smaller sponsors are understated.
