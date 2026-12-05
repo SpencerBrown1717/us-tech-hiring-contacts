@@ -1,13 +1,14 @@
-# US hiring contacts for SWE / FDE / AI Eng / ML Eng job search (growing daily, latest Dec 4, 2026)
+# US hiring contacts for SWE / FDE / AI Eng / ML Eng job search (growing daily, latest Dec 5, 2026)
 
-1,600 people so far (Dec 3: 800, Dec 4: 800; a new batch of 800 with zero overlap is added each day through Dec 10, files are named by date): heads of HR, heads of talent / recruiting leaders, and engineering managers or directors (the people who hire SWE, forward deployed, AI and ML engineers) at 250+ US firms.
+2,400 people so far (Dec 3: 800, Dec 4: 800, Dec 5: 800; a new batch of 800 with zero overlap is added each day through Dec 10, files are named by date): heads of HR, heads of talent / recruiting leaders, and engineering managers or directors (the people who hire SWE, forward deployed, AI and ML engineers) at 250+ US firms.
 
 ## Running total
 | Day | Rows | HR/Talent | Engineering | H-1B Strong / Moderate / Some | email_verified | pattern-inferred guess | third-party unverified | firm main line |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-03 | 800 | 459 | 341 | 206 / 524 / 70 | 23 | 636 | 79 | 737 |
 | 2026-12-04 | 800 | 460 | 340 | 340 / 376 / 84 | 30 | 581 | 76 | 743 |
-| Total | 1,600 | | | | | | | |
+| 2026-12-05 | 800 | 460 | 340 | 375 / 361 / 64 | 24 | 578 | 74 | 747 |
+| Total | 2,400 | | | | | | | |
 
 No row appears twice (checked by LinkedIn URL and by name + firm). phone_direct is empty on every row.
 
